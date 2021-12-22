@@ -5,3 +5,6 @@ The more popular a video is, the more accurate that approximation will be.
 
 # Can YouTube/Google block the extension?
 They can not. The extension is independent from YouTube or their systems.
+
+# How can I use it on my phone?
+TBR.
