@@ -8,4 +8,4 @@ They can not. The extension is independent from YouTube or their systems.
 
 ## How can I use it on my phone?
 The integration is up to the maintainers of 3rd party YouTube clients (such as YouTube Vanced).  
-For the time being you can [install the extension in your mobile browser](https://github.com/Anarios/return-youtube-dislike/wiki/Technical-help#other-platform) and the use web version of YouTube instead of a client.
+For the time being you can [install the extension in your mobile browser](https://github.com/Anarios/return-youtube-dislike/wiki/Technical-help#other-platforms) and the use web version of YouTube instead of a client.
