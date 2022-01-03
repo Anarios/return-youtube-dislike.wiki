@@ -19,7 +19,7 @@
 
 ## Extension
 
-(for Windows & MACs)
+(for Windows & Macs)
 
 ### Basic checks
 
