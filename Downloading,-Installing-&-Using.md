@@ -34,15 +34,15 @@
       - [Firefox Based Browsers](#firefox-based-browsers-3)
       - [Chromium Based Browsers](#chromium-based-browsers-3)
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## Downloading
 
 ### Desktop (all OS supported by these browsers)
 
-᲼᲼
+‎
 
 #### [Chromium Based Browsers][4]
 
@@ -55,14 +55,14 @@ This extension has been tested to work on these browsers.
 
 It should be able to work on [all Chromium-based browsers (list here)][4]. But that isn't guaranteed.
 
-᲼᲼
+‎
 
 #### [Firefox Based Browsers][5]
 
 - [Firefox][2]
 - This addon should be able to run on most of the [Firefox-based browsers][5]. But isn't guaranteed.
 
-᲼᲼
+‎
 
 ### Mobile
 
@@ -79,7 +79,7 @@ It should be able to work on [all Chromium-based browsers (list here)][4]. But t
 
 - This addon should be able to run on most of the [Firefox-based browsers][5]. But isn't guaranteed.
 
-᲼᲼
+‎
 
 #### iOS
 
@@ -100,19 +100,19 @@ For now, you can try this
 
 [Download from here](https://returnyoutubedislike.com/install)
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## Installation
 
 ### Desktop
 
-᲼᲼
+‎
 
 #### [**Chromium based browsers**][4]
 
-᲼᲼
+‎
 
 ##### From Chrome Webstore
 
@@ -121,7 +121,7 @@ For now, you can try this
 3. Wait for the extension to download and
 4. 🙂 Installed !!
 
-᲼᲼
+‎
 
 ##### From crx/zip file
 
@@ -134,7 +134,7 @@ For now, you can try this
 7. Installation Completed 🎉
 8. Remember to **turn off the "developer mode"** if not needed
 
-᲼᲼
+‎
 
 ##### From unzipped folder
 
@@ -146,7 +146,7 @@ For now, you can try this
 6. The extension should be installed 🎉
 7. Remember to **turn off the "developer mode"** if not needed
 
-᲼᲼
+
 
 #### [**Firefox Based Browsers**][5]
 
@@ -156,7 +156,7 @@ For now, you can try this
 2. Click on `Add to Firefox`
 3. Done 🎉 The extension should be installed.
 
-᲼᲼
+‎
 
 ##### From xpi/jar/zip file
 
@@ -169,7 +169,7 @@ For now, you can try this
 5. Select and click to open it.
 6. Done 🎉 The extension should be installed.
 
-᲼᲼
+‎
 
 ### Mobile
 
@@ -190,9 +190,9 @@ For now, you can try this
 - [For iOS click here](#ios)
 - Only available on Firefox-based browsers because Chromium-based browsers for the Android platform don't support installing extensions.
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## Using
 
@@ -202,9 +202,9 @@ If required you can restart your browser.
 
 **🎉 🎊 Congratulations** 🥳 🎊
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## Updating
 
@@ -224,9 +224,9 @@ On [Firefox based browsers][5] for mobile
 
 - [from addon store][2]
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## Miscellaneous
 
@@ -241,7 +241,7 @@ On [Firefox based browsers][5] for mobile
 2. Click on "Install YouTube"
 3. 🎉Done!
 
-᲼᲼
+‎
 
 ##### Firefox Based Browsers
 
@@ -261,7 +261,7 @@ You can also refer here (for pictures):
 
 [How to Enable the Site-Specific Browser (SSB) in Firefox - Make Tech Easier](https://www.maketecheasier.com/enable-site-specific-browser-firefox)
 
-᲼᲼
+‎
 
 #### Mobile
 
@@ -278,7 +278,7 @@ You can also refer here (for pictures):
 8. Tap - `Add` when asked `Add to Home screen?`
 9. Enjoy the YT site as a Firefox nightly app !!
 
-᲼᲼
+‎
 
 ##### [Chromium Based Browsers][4]
 
@@ -296,9 +296,9 @@ But still - here are the steps:
 8. Tap - `Add` when asked `Add to Home screen?`
 9. Enjoy the YT site as an app !!
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 <!-- links -->
 
