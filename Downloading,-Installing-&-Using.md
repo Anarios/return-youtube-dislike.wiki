@@ -162,7 +162,7 @@ For now, you can try this
 
 1. Type `about:addons` in the address bar and press "Enter". Alternatively, You can use
    `Ctrl` + `Shift` + `A` on Windows and
-   `Cmd` + `Shift` + `A` on MAC and
+   `Cmd` + `Shift` + `A` on Mac and
 2. Click on the Setting Gear icon `⚙`.
 3. Click on `Install Add-on From File...`
 4. Locate and click on the .xpi/.jar/.zip file.
