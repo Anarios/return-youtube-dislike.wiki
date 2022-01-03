@@ -15,7 +15,7 @@
   - [Contact in Discord Server](#contact-in-discord-server)
   - [Useful Links](#useful-links)
 
-᲼᲼
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Extension
 
