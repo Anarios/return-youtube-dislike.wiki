@@ -15,7 +15,7 @@
   - [Contact in Discord Server](#contact-in-discord-server)
   - [Useful Links](#useful-links)
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+‎
 
 ## Extension
 
@@ -30,7 +30,7 @@
 5. [Check service worker] (only for chromium based browsers)
 6. [If you are on Windows 7 read this](#install-certificates)
 
-᲼᲼
+‎
 
 ### Check API status
 
@@ -44,7 +44,7 @@ If the basic checks didn't resolve anything
 
 **If you see "Certificate error" and [if you are on Windows 7 (or earlier) read this](#install-certificates)**
 
-᲼᲼
+‎
 
 ### Check for [Service Worker bug][5]
 
@@ -60,7 +60,7 @@ If nothing mentioned above this helped
 
 **This is not a bug in the extension.** This is a bug in the browsers. **We cannot do anything about this.**
 
-᲼᲼
+‎
 
 ### Install certificates
 
@@ -87,7 +87,7 @@ If you don't want to install the certificate from Google drive
 
 **To make sure that you have installed the correct certificate, you should consider checking if the thumbprints match.** To do this you can follow this guide: [How to check a certificate's thumbprint](https://knowledge.digicert.com/solution/SO9840.html)
 
-᲼᲼
+‎
 
 ### Check for logs in the console
 
@@ -104,7 +104,7 @@ If you don't want to install the certificate from Google drive
 <!-- If ever needed
    - For Android refer to this article: [Remote debug Android devices](https://developer.chrome.com/docs/devtools/remote-debugging/) -->
 
-᲼᲼
+‎
 
 #### [In Firefox Based Browsers][2]
 
@@ -116,23 +116,23 @@ If you don't want to install the certificate from Google drive
 3. Type `Return`.
 4. If you see any errors in red [please contact us][4] and report them in our [discord server][3]
 
-᲼᲼
+‎
 
 ## iOS app
 
 Coming soon. Please have patience.
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## YouTube Vanced  app
 
 Coming soon. Please have patience.
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## Contact in Discord Server
 
@@ -151,9 +151,9 @@ Coming soon. Please have patience.
   "update_frequency" : "low"
 } -->
 
-᲼᲼
+‎
 
-᲼᲼
+‎
 
 ## Useful Links
 
