@@ -9,9 +9,9 @@
 ## Guides
 
 - [Downloading, Installing & Using](https://github.com/Anarios/return-youtube-dislike/wiki/Downloading,-Installing-&-Using)
-- [Troubleshooting](https://github.com/Anarios/return-youtube-dislike/wiki/Technical-help)
-- [FAQ](https://github.com/Anarios/return-youtube-dislike/wiki/FAQ)
-<!-- - [When & How to Report Bugs](Guide__Bug_Reporting.md)
+- [Troubleshooting](https://github.com/Anarios/return-youtube-dislike/wiki/Troubleshooting-Guide)
+<!-- - [FAQ](FAQ.md)
+- [When & How to Report Bugs](Guide__Bug_Reporting.md)
 - [Contributing](https://github.com/Anarios/return-youtube-dislike/blob/main/CONTRIBUTING.md) -->
 <!-- - [How to update wiki](/) -->
 
