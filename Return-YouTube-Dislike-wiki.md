@@ -1,14 +1,10 @@
-<!-- <h1> Welcome to the Return-YouTube-Dislike wiki </h1> -->
-
-᲼᲼
-
 **Contents**
 
 - [Guides](#guides.md)
 <!-- - [FAQs](#faqs)
 - [Other Lists](#other-lists) -->
 
-᲼᲼
+‎
 
 ## Guides
 
@@ -19,7 +15,8 @@
 - [Contributing](https://github.com/Anarios/return-youtube-dislike/blob/main/CONTRIBUTING.md) -->
 <!-- - [How to update wiki](/) -->
 
-᲼᲼
+‎
+
 <!--
 ## FAQs
 
@@ -28,7 +25,7 @@
 - [Technical](FAQ_Technical.md)
 - [Creators](FAQ_Creators.md)
 
-᲼᲼
+‎
 
 ## Other Lists
 
