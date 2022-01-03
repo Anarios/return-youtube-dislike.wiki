@@ -1,7 +1,3 @@
-<h1> Downloading, Installing & Using Return YouTube Dislike </h1>
-
-᲼᲼
-
 **Contents**
 
 - [Downloading](#downloading)
