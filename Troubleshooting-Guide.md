@@ -1,21 +1,24 @@
 **Index**
 
-- [Troubleshooting Guide](#troubleshooting-guide)
-  - [Extension](#extension)
-    - [Basic checks](#basic-checks)
-    - [Check API status](#check-api-status)
-    - [Install certificates](#install-certificates)
-    - [Check for logs in the console](#check-for-logs-in-the-console)
-      - [In Chromium Based browsers](#in-chromium-based-browsers)
-      - [In Firefox Based Browsers](#in-firefox-based-browsers)
-    - [Check for conflicting extensions](#check-for-conflicting-extensions)
-  - [Userscript](#userscript)
-  - [iOS app](#ios-app)
-  - [YouTube Vanced  app](#youtube-vanced--app)
-  - [Contact in Discord Server](#contact-in-discord-server)
-  - [Useful Links](#useful-links)
+- [Extension](#extension)
+  - [Basic checks](#basic-checks)
+  - [Check API status](#check-api-status)
+  - [Install certificates](#install-certificates)
+  - [Check for logs in the console](#check-for-logs-in-the-console)
+    - [In Chromium Based browsers](#in-chromium-based-browsers)
+    - [In Firefox Based Browsers](#in-firefox-based-browsers)
+  - [Check for conflicting extensions](#check-for-conflicting-extensions)
+  - [Known conflicts](#known-conflicts)
+    - [Any extension that modifies YouTube's page](#any-extension-that-modifies-youtubes-page)
+    - [Ad-blockers, Antivirus, Cleaners](#ad-blockers-antivirus-cleaners)
+    - [scriptSafe](#scriptsafe)
+    - [uMatrix](#umatrix)
+- [iOS app](#ios-app)
+- [YouTube Vanced  app](#youtube-vanced--app)
+- [Contact in Discord Server](#contact-in-discord-server)
+- [Useful Links](#useful-links)
 
-‎
+<br>
 
 ## Extension
 
@@ -30,7 +33,7 @@
 5. [Check service worker] (only for chromium based browsers)
 6. [If you are on Windows 7 read this](#install-certificates)
 
-‎
+<br>
 
 ### Check API status
 
@@ -44,7 +47,7 @@ If the basic checks didn't resolve anything
 
 **If you see "Certificate error" and [if you are on Windows 7 (or earlier) read this](#install-certificates)**
 
-‎‎
+<br><br>
 
 ### Install certificates
 
@@ -71,7 +74,7 @@ If you don't want to install the certificate from Google drive
 
 **To make sure that you have installed the correct certificate, you should consider checking if the thumbprints match.** To do this you can follow this guide: [How to check a certificate's thumbprint](https://knowledge.digicert.com/solution/SO9840.html)
 
-‎
+<br>
 
 ### Check for logs in the console
 
@@ -88,7 +91,7 @@ If you don't want to install the certificate from Google drive
 <!-- If ever needed
    - For Android refer to this article: [Remote debug Android devices](https://developer.chrome.com/docs/devtools/remote-debugging/) -->
 
-‎
+<br>
 
 #### [In Firefox Based Browsers][2]
 
@@ -100,39 +103,71 @@ If you don't want to install the certificate from Google drive
 3. Type `Return`.
 4. If you see any errors in red [please contact us][4] and report them in our [discord server][3]
 
-<br/>
+<br>
 
 ### Check for conflicting extensions
 
-Some privacy and/or security focused extensions such as ad- or script-blockers might prevent the extension's from working correctly.  
+Some privacy and/or security-focused extensions such as ad- or script-blockers might prevent the extension from working correctly.  
 Try to disable all other extensions and test whether the extension works.  
 If it does, find the extension(s) preventing RYD from working correctly and re-configure them in a way that'd stop them from interfering.
 
+<br>
+
 ### Known conflicts
 
-> #### scriptSafe 
-> Trust `returnyoutubedislikeapi.com` manually  
-> ![](https://cdn.discordapp.com/attachments/821116437720334397/929814357708247060/unknown.png)
+Some extension categories are known to cause problems and unexpected behavior.
 
-> #### uMatrix
-> Allow XHR for `returnyoutubedislikeapi.com` manually  
-> ![](https://media.discordapp.net/attachments/821116437720334397/929813724238336141/unknown.png)
+#### Any extension that modifies YouTube's page
+
+Return YouTube Dislike extension depends on YouTube's Dislike button to find the dislike count and change it for you. But it can only do so with standard YouTube pages.
+
+So, if you use any extension that modifies YouTube's page, it can conflict with this extension.
+
+**Solution:** Disable the extension(s).
+
+<br>
+
+#### Ad-blockers, Antivirus, Cleaners
+
+These have been reported to interfere with the normal functioning of the extension.
+
+**Solution:** Disable the extension or remove their permission to function on YouTube
+
+<br>
+
+#### scriptSafe
+
+**Solution:** Trust `returnyoutubedislikeapi.com` manually
+
+> ![rust returnyoutubedislikeapi.com manually](https://cdn.discordapp.com/attachments/821116437720334397/929814357708247060/unknown.png)
+
+<br>
+
+#### uMatrix
+
+**Solution:** Allow XHR for `returnyoutubedislikeapi.com` manually
+
+> ![Allow XHR for `returnyoutubedislikeapi.com` manually](https://media.discordapp.net/attachments/821116437720334397/929813724238336141/unknown.png)
+
+<br>
+
+<br>
 
 ## iOS app
 
 Coming soon. Please have patience.
 
-‎
+<br>
 
-‎
+<br>
 
 ## YouTube Vanced  app
 
 Coming soon. Please have patience.
 
-‎
+<br>
 
-‎
+<br>
 
 ## Contact in Discord Server
 
@@ -151,9 +186,9 @@ Coming soon. Please have patience.
   "update_frequency" : "low"
 } -->
 
-‎
+<br>
 
-‎
+<br>
 
 ## Useful Links
 
@@ -162,8 +197,6 @@ Coming soon. Please have patience.
 [List of Firefox Based Browsers][2]
 
 [Return-YouTube-Dislike Discord Server][3]
-
-[Service Worker Bug in Chromium Based Browsers][5]
 
 <!-- links -->
 
