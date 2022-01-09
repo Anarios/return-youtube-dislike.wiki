@@ -4,11 +4,11 @@
   - [Extension](#extension)
     - [Basic checks](#basic-checks)
     - [Check API status](#check-api-status)
-    - [Check for Service Worker bug](#check-for-service-worker-bug)
     - [Install certificates](#install-certificates)
     - [Check for logs in the console](#check-for-logs-in-the-console)
       - [In Chromium Based browsers](#in-chromium-based-browsers)
       - [In Firefox Based Browsers](#in-firefox-based-browsers)
+    - [Check for conflicting extensions](#check-for-conflicting-extensions)
   - [Userscript](#userscript)
   - [iOS app](#ios-app)
   - [YouTube Vanced  app](#youtube-vanced--app)
@@ -44,23 +44,7 @@ If the basic checks didn't resolve anything
 
 **If you see "Certificate error" and [if you are on Windows 7 (or earlier) read this](#install-certificates)**
 
-‎
-
-### Check for [Service Worker bug][5]
-
-[in Chromium-based browsers][1]
-
-If nothing mentioned above this helped
-
-1. Open any video on YouTube.
-2. Open a new tab.
-3. Type [chrome://extensions](chrome://extensions) in [address bar](https://en.wikipedia.org/wiki/Address_bar#Address_bar_implementations) (the [**topmost bar**](https://upload.wikimedia.org/wikipedia/commons/6/68/HTTPS_and_padlock_in_website_address_bar.jpg) below tabs)
-4. Find the extension.
-5. If it's written `service worker (Inactive)` in red, then the problem is with your browser.
-
-**This is not a bug in the extension.** This is a bug in the browsers. **We cannot do anything about this.**
-
-‎
+‎‎
 
 ### Install certificates
 
@@ -116,7 +100,19 @@ If you don't want to install the certificate from Google drive
 3. Type `Return`.
 4. If you see any errors in red [please contact us][4] and report them in our [discord server][3]
 
-‎
+<br/>
+
+### Check for conflicting extensions
+
+Some privacy and/or security focused extensions such as ad- or script-blockers might prevent the extension's from working correctly.  
+Try to disable all other extensions and test whether the extension works.  
+If it does, find the extension(s) preventing RYD from working correctly and re-configure them in a way that'd stop them from interfering.
+
+### Known conflicts
+
+> #### scriptSafe 
+> Whitelist `returnyoutubedislikeapi.com` manually  
+> ![](https://cdn.discordapp.com/attachments/821116437720334397/929808770555596910/unknown.png)
 
 ## iOS app
 
@@ -174,5 +170,3 @@ Coming soon. Please have patience.
 [3]: https://discord.gg/mYnESY4Md5
 
 [4]: #contact-in-discord-server
-
-[5]: https://bugs.chromium.org/p/chromium/issues/detail?id=1271154
