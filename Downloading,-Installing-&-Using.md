@@ -94,7 +94,7 @@ For now, you can try this
 
 - [For Jailbroken iOS - **WE TAKE NO RESPONSIBILITY. USE AT YOUR OWN RISK**](https://repo.lillieweeb001.xyz/)
   
-  This is an iOS port [**developed by a separate team**](https://github.com/LillieWeeb001/Return-YouTube-Dislikes/) not related to the owner of github.com/Anarios/return-youtube-dislike
+  This is an iOS port [**developed by a separate team**](https://github.com/PoomSmart/Return-YouTube-Dislikes) not related to the owner of github.com/Anarios/return-youtube-dislike
 
 #### Userscript
 
