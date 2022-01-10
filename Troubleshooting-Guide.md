@@ -9,10 +9,6 @@
     - [In Firefox Based Browsers](#in-firefox-based-browsers)
   - [Check for conflicting extensions](#check-for-conflicting-extensions)
   - [Known conflicts](#known-conflicts)
-    - [Any extension that modifies YouTube's page](#any-extension-that-modifies-youtubes-page)
-    - [Ad-blockers, Antivirus, Cleaners](#ad-blockers-antivirus-cleaners)
-    - [scriptSafe](#scriptsafe)
-    - [uMatrix](#umatrix)
 - [iOS app](#ios-app)
 - [YouTube Vanced  app](#youtube-vanced--app)
 - [Contact in Discord Server](#contact-in-discord-server)
@@ -107,7 +103,7 @@ If you don't want to install the certificate from Google drive
 
 ### Check for conflicting extensions
 
-Some privacy and/or security-focused extensions such as ad- or script-blockers might prevent the extension from working correctly.  
+Some privacy and/or security-focused extensions such as ad- or script-blockers, as well as YouTube customization plugins might prevent the extension from working correctly.  
 Try to disable all other extensions and test whether the extension works.  
 If it does, find the extension(s) preventing RYD from working correctly and re-configure them in a way that'd stop them from interfering.
 
@@ -115,38 +111,18 @@ If it does, find the extension(s) preventing RYD from working correctly and re-c
 
 ### Known conflicts
 
-Some extension categories are known to cause problems and unexpected behavior.
-
-#### Any extension that modifies YouTube's page
-
-Return YouTube Dislike extension depends on YouTube's Dislike button to find the dislike count and change it for you. But it can only do so with standard YouTube pages.
-
-So, if you use any extension that modifies YouTube's page, it can conflict with this extension.
-
-**Solution:** Disable the extension(s).
-
-<br>
-
-#### Ad-blockers, Antivirus, Cleaners
-
-These have been reported to interfere with the normal functioning of the extension.
-
-**Solution:** Disable the extension or remove their permission to function on YouTube
-
-<br>
-
-#### scriptSafe
-
-**Solution:** Trust `returnyoutubedislikeapi.com` manually
-
+> ### scriptSafe
+> 
+> **Solution:** Trust `returnyoutubedislikeapi.com` manually
+>
 > ![rust returnyoutubedislikeapi.com manually](https://cdn.discordapp.com/attachments/821116437720334397/929814357708247060/unknown.png)
 
 <br>
 
-#### uMatrix
-
-**Solution:** Allow XHR for `returnyoutubedislikeapi.com` manually
-
+> ### uMatrix
+>
+> **Solution:** Allow XHR for `returnyoutubedislikeapi.com` manually
+>
 > ![Allow XHR for `returnyoutubedislikeapi.com` manually](https://media.discordapp.net/attachments/821116437720334397/929813724238336141/unknown.png)
 
 <br>
