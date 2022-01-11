@@ -1,48 +1,49 @@
 **Contents**
 
-- [Downloading](#downloading)
-  - [Desktop (all OS supported by these browsers)](#desktop-all-os-supported-by-these-browsers)
-    - [Chromium Based Browsers](#chromium-based-browsers)
-    - [Firefox Based Browsers](#firefox-based-browsers)
-  - [Mobile](#mobile)
-    - [Android](#android)
-    - [iOS](#ios)
-    - [Userscript](#userscript)
-- [Installation](#installation)
-  - [Desktop](#desktop)
-    - [**Chromium based browsers**](#chromium-based-browsers-1)
-      - [From Chrome Webstore](#from-chrome-webstore)
-      - [From crx/zip file](#from-crxzip-file)
-      - [From unzipped folder](#from-unzipped-folder)
-    - [**Firefox Based Browsers**](#firefox-based-browsers-1)
-      - [From addon store](#from-addon-store)
-      - [From xpi/jar/zip file](#from-xpijarzip-file)
-  - [Mobile](#mobile-1)
-    - [Android](#android-1)
-      - [App from Play Store](#app-from-play-store)
-      - [On Firefox](#on-firefox)
-    - [iOS](#ios-1)
-- [Using](#using)
-- [Updating](#updating)
-  - [Extension / Addon](#extension--addon)
-- [Miscellaneous](#miscellaneous)
-  - [Using YouTube website as an app with an extension](#using-youtube-website-as-an-app-with-an-extension)
-    - [Desktop](#desktop-1)
-      - [Chromium Based Browsers](#chromium-based-browsers-2)
-      - [Firefox Based Browsers](#firefox-based-browsers-2)
-    - [Mobile](#mobile-2)
-      - [Firefox Based Browsers](#firefox-based-browsers-3)
-      - [Chromium Based Browsers](#chromium-based-browsers-3)
+- [Downloading, Installing & Using](#downloading-installing--using)
+  - [Downloading](#downloading)
+    - [Desktop (all OS supported by these browsers)](#desktop-all-os-supported-by-these-browsers)
+      - [Chromium Based Browsers](#chromium-based-browsers)
+      - [Firefox Based Browsers](#firefox-based-browsers)
+    - [Mobile](#mobile)
+      - [Android](#android)
+      - [iOS](#ios)
+      - [Userscript](#userscript)
+  - [Installation](#installation)
+    - [Desktop](#desktop)
+      - [**Chromium based browsers**](#chromium-based-browsers-1)
+        - [From Chrome Webstore](#from-chrome-webstore)
+        - [From crx/zip file](#from-crxzip-file)
+        - [From unzipped folder](#from-unzipped-folder)
+      - [**Firefox Based Browsers**](#firefox-based-browsers-1)
+        - [From addon store](#from-addon-store)
+        - [From xpi/jar/zip file](#from-xpijarzip-file)
+    - [Mobile](#mobile-1)
+      - [Android](#android-1)
+        - [App from Play Store](#app-from-play-store)
+        - [On Firefox](#on-firefox)
+      - [iOS](#ios-1)
+  - [Using](#using)
+  - [Updating](#updating)
+    - [Extension / Addon](#extension--addon)
+  - [Miscellaneous](#miscellaneous)
+    - [Using YouTube website as an app with an extension](#using-youtube-website-as-an-app-with-an-extension)
+      - [Desktop](#desktop-1)
+        - [Chromium Based Browsers](#chromium-based-browsers-2)
+        - [Firefox Based Browsers](#firefox-based-browsers-2)
+      - [Mobile](#mobile-2)
+        - [Firefox Based Browsers](#firefox-based-browsers-3)
+        - [Chromium Based Browsers](#chromium-based-browsers-3)
 
-‎
+<br>
 
-‎
+<br>
 
 ## Downloading
 
 ### Desktop (all OS supported by these browsers)
 
-‎
+<br>
 
 #### [Chromium Based Browsers][4]
 
@@ -55,31 +56,37 @@ This extension has been tested to work on these browsers.
 
 It should be able to work on [all Chromium-based browsers (list here)][4]. But that isn't guaranteed.
 
-‎
+<br>
 
 #### [Firefox Based Browsers][5]
 
 - [Firefox][2]
 - This addon should be able to run on most of the [Firefox-based browsers][5]. But isn't guaranteed.
 
-‎
+<br>
 
 ### Mobile
 
 #### Android
 
-1. apk app file
+1. **F-Droid Store**
 
-    You can download the apk file from
-    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/)
+- [Show Youtube Dislikes](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
+  
+  [Download from here (Click here)](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
 
-    **Note: This app is NOT made by the original author of the extension**.
+  The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://github.com/jesperbakhandskemager/view-youtube-dislike)
 
-  2.[Firefox Nightly][2]
+  You can download the apk file from
+  [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/)
+
+  **Note: This app is NOT made by the original author of the extension**.
+
+2. [**Firefox Nightly**][2]
 
 - This addon should be able to run on most of the [Firefox-based browsers][5]. But isn't guaranteed.
 
-‎
+<br>
 
 #### iOS
 
@@ -100,19 +107,19 @@ For now, you can try this
 
 [Download from here](https://returnyoutubedislike.com/install)
 
-‎
+<br>
 
-‎
+<br>
 
 ## Installation
 
 ### Desktop
 
-‎
+<br>
 
 #### [**Chromium based browsers**][4]
 
-‎
+<br>
 
 ##### From Chrome Webstore
 
@@ -121,7 +128,7 @@ For now, you can try this
 3. Wait for the extension to download and
 4. 🙂 Installed !!
 
-‎
+<br>
 
 ##### From crx/zip file
 
@@ -134,7 +141,7 @@ For now, you can try this
 7. Installation Completed 🎉
 8. Remember to **turn off the "developer mode"** if not needed
 
-‎
+<br>
 
 ##### From unzipped folder
 
@@ -146,7 +153,7 @@ For now, you can try this
 6. The extension should be installed 🎉
 7. Remember to **turn off the "developer mode"** if not needed
 
-
+<br>
 
 #### [**Firefox Based Browsers**][5]
 
@@ -156,7 +163,7 @@ For now, you can try this
 2. Click on `Add to Firefox`
 3. Done 🎉 The extension should be installed.
 
-‎
+<br>
 
 ##### From xpi/jar/zip file
 
@@ -169,7 +176,7 @@ For now, you can try this
 5. Select and click to open it.
 6. Done 🎉 The extension should be installed.
 
-‎
+<br>
 
 ### Mobile
 
@@ -190,9 +197,9 @@ For now, you can try this
 - [For iOS click here](#ios)
 - Only available on Firefox-based browsers because Chromium-based browsers for the Android platform don't support installing extensions.
 
-‎
+<br>
 
-‎
+<br>
 
 ## Using
 
@@ -202,9 +209,9 @@ If required you can restart your browser.
 
 **🎉 🎊 Congratulations** 🥳 🎊
 
-‎
+<br>
 
-‎
+<br>
 
 ## Updating
 
@@ -224,9 +231,9 @@ On [Firefox based browsers][5] for mobile
 
 - [from addon store][2]
 
-‎
+<br>
 
-‎
+<br>
 
 ## Miscellaneous
 
@@ -241,7 +248,7 @@ On [Firefox based browsers][5] for mobile
 2. Click on "Install YouTube"
 3. 🎉Done!
 
-‎
+<br>
 
 ##### Firefox Based Browsers
 
@@ -261,7 +268,7 @@ You can also refer here (for pictures):
 
 [How to Enable the Site-Specific Browser (SSB) in Firefox - Make Tech Easier](https://www.maketecheasier.com/enable-site-specific-browser-firefox)
 
-‎
+<br>
 
 #### Mobile
 
@@ -278,7 +285,7 @@ You can also refer here (for pictures):
 8. Tap - `Add` when asked `Add to Home screen?`
 9. Enjoy the YT site as a Firefox nightly app !!
 
-‎
+<br>
 
 ##### [Chromium Based Browsers][4]
 
@@ -296,9 +303,9 @@ But still - here are the steps:
 8. Tap - `Add` when asked `Add to Home screen?`
 9. Enjoy the YT site as an app !!
 
-‎
+<br>
 
-‎
+<br>
 
 <!-- links -->
 
