@@ -87,6 +87,12 @@ It should be able to work on [all Chromium-based browsers (list here)][4]. But t
 
 - This addon should be able to run on most of the [Firefox-based browsers][5]. But isn't guaranteed.
 
+3. [**Chromium Based browsers**][4]
+
+Most [**Chromium Based browsers**][4] **don't support extensions on Android or iOS**
+
+However, [Kiwi Browser](https://kiwibrowser.com/) does. You can refer to this video - [Google Chrome Extensions on Android with Kiwi Browser!](https://youtu.be/T6J0T_-oim4)
+
 <br>
 
 #### iOS
@@ -289,8 +295,6 @@ You can also refer here (for pictures):
 <br>
 
 ##### [Chromium Based Browsers][4]
-
-[**Chromium Based browsers**][4] **don't support extensions on Android or iOS**
 
 But still - here are the steps:
 
