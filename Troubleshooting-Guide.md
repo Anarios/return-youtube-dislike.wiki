@@ -139,7 +139,7 @@ Coming soon. Please have patience.
 
 ## YouTube Vanced  app
 
-Coming soon. Please have patience.
+[Contact Vanced Team - discord.gg/vanced][5]
 
 <br>
 
@@ -174,6 +174,8 @@ Coming soon. Please have patience.
 
 [Return-YouTube-Dislike Discord Server][3]
 
+[YouTube Vanced Discord Server][5]
+
 <!-- links -->
 
 [1]: https://en.wikipedia.org/wiki/Chromium_(web_browser)#Browsers_based_on_Chromium
@@ -183,3 +185,5 @@ Coming soon. Please have patience.
 [3]: https://discord.gg/mYnESY4Md5
 
 [4]: #contact-in-discord-server
+
+[5]: https://discord.gg/vanced
