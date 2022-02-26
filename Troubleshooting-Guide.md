@@ -141,7 +141,7 @@ Coming soon. Please have patience.
 
 If you have issue please check our link below. <br>
 1. [Vanced Common Issue.](https://telegra.ph/Troubleshooting-for-vanced-03-19) <br>
-2. [Issue & FAQ With Lastest Vanced.](https://canelex.notion.site/canelex/778006da559741f59e52a2ede07e8ffc?v=5a7d5ffcdf9845bbb83cd899ad941a63) <br><br>
+2. [Issue & FAQ With Latest Vanced.](https://canelex.notion.site/canelex/778006da559741f59e52a2ede07e8ffc?v=5a7d5ffcdf9845bbb83cd899ad941a63) <br><br>
 
 If you do not see your issue above, please join our server.<br>
 1. [Contact Vanced Team - discord.gg/vanced][5]
