@@ -10,7 +10,7 @@
   - [Check for conflicting extensions](#check-for-conflicting-extensions)
   - [Known conflicts](#known-conflicts)
 - [iOS app](#ios-app)
-- [YouTube Vanced  app](#youtube-vanced--app)
+- [YouTube Vanced app](#youtube-vanced-app)
 - [Contact in Discord Server](#contact-in-discord-server)
 - [Useful Links](#useful-links)
 
@@ -138,6 +138,7 @@ Coming soon. Please have patience.
 <br>
 
 ## YouTube Vanced app
+
 
 If you have issue please check our link below. <br>
 1. [Vanced Common Issue.](https://telegra.ph/Troubleshooting-for-vanced-03-19) <br>
