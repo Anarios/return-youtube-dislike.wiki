@@ -137,14 +137,15 @@ Coming soon. Please have patience.
 
 <br>
 
-## YouTube Vanced  app
+## YouTube Vanced app
 
-[Contact Vanced Team - discord.gg/vanced][5]
+If you have issue please check our link below. <br>
+1. [Vanced Common Issue.](https://telegra.ph/Troubleshooting-for-vanced-03-19) <br>
+2. [Issue & FAQ With Lastest Vanced.](https://canelex.notion.site/canelex/778006da559741f59e52a2ede07e8ffc?v=5a7d5ffcdf9845bbb83cd899ad941a63) <br><br>
 
-<br>
-
-<br>
-
+If you do not see your issue above, please join our server.<br>
+1. [Contact Vanced Team - discord.gg/vanced][5]
+<br><br>
 ## Contact in Discord Server
 
 **Only if nothing mentioned above helped and you still have a problem.**
