@@ -70,28 +70,37 @@ It should be able to work on [all Chromium-based browsers (list here)][4]. But t
 
 #### Android
 
-1. **F-Droid Store**
+1. **YouTube Vanced**
 
-- [Show Youtube Dislikes](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
+  This is a third party implementation
+
+  **This is not created by the owner of this repository**
+
+  [Download from vancedapp.com][7]
+
+2. **From F-Droid Store**
+
+  - [Show Youtube Dislikes](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
   
-  [Download from here (Click here)](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
+    [Download from here (Click here)](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
 
-  The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://github.com/jesperbakhandskemager/view-youtube-dislike)
+    The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://github.com/jesperbakhandskemager/view-youtube-dislike)
 
-  You can download the apk file from
-  [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/)
+    You can download the apk file from
+    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/)
 
-  **Note: This app is NOT made by the original author of the extension**.
+    **Note: This app is NOT made by the original author of the extension**.
 
-2. [**Firefox Nightly**][2]
+3. [**Firefox Nightly**][2]
 
-- This addon should be able to run on most of the [Firefox-based browsers][5]. But isn't guaranteed.
+  - This addon should be able to run on most of the [Firefox-based browsers][5]. But isn't guaranteed.
 
-3. [**Chromium Based browsers**][4]
+4. [**Chromium Based browsers**][4]
 
-Most [**Chromium Based browsers**][4] **don't support extensions on Android or iOS**
+  Most [**Chromium Based browsers**][4] **don't support extensions on Android or iOS**
 
-However, [Kiwi Browser](https://kiwibrowser.com/) does. You can refer to this video - [Google Chrome Extensions on Android with Kiwi Browser!](https://youtu.be/T6J0T_-oim4)
+  However, [Kiwi Browser](https://kiwibrowser.com/) does. You can refer to this video - [Google Chrome Extensions on Android with Kiwi Browser!] 
+ (https://youtu.be/T6J0T_-oim4)
 
 <br>
 
@@ -192,6 +201,11 @@ For now, you can try this
 ##### App from Play Store
 
 - Although app(s) which use this API exists but aren't they official.
+
+##### youtube Vanced
+
+- This is a third party implementation & **not created by the owner of this extension**
+- [Download it from vancedapp.com][7]
   
 ##### On Firefox
 
@@ -221,6 +235,10 @@ If required you can restart your browser.
 <br>
 
 ## Updating
+
+### YouTube Vanced
+
+VancedManager should handle that for you
 
 ### Extension / Addon
 
@@ -325,3 +343,5 @@ But still - here are the steps:
 [5]: https://en.wikipedia.org/wiki/Category:Web_browsers_based_on_Firefox
 
 [6]: chrome://extensions
+
+[7]: https://vancedapp.com/
