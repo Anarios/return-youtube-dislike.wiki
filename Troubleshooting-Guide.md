@@ -140,8 +140,9 @@ Coming soon. Please have patience.
 ## YouTube Vanced app
 <!-- Youtube Vanced -->
 If you have issue please check our link below.
-1. [Vanced Common Issue.](https://telegra.ph/Troubleshooting-for-vanced-03-19)
-2. [Issue & FAQ With Latest Vanced.](https://canelex.notion.site/canelex/778006da559741f59e52a2ede07e8ffc?v=5a7d5ffcdf9845bbb83cd899ad941a63)
+1. [Vanced Troubleshooting.](https://vanced.notion.site/vanced/17fe35c2ed654afaab7d0e544f1b805e?v=e8649f4155574e35b5c8d8097bbf5c3f)
+2. [Vanced FAQ.](https://vanced.notion.site/vanced/f280fa39e4dd4285aeb2d175465903cc?v=92f52aafdf634222b71c68cd7dddbf22)
+3. [(OLD) Vanced Troubleshooting.](https://telegra.ph/Troubleshooting-for-vanced-03-19)
 
 If you do not see your issue above, please join our server.
 1. [Contact Vanced Team - discord.gg/Vanced][5]
