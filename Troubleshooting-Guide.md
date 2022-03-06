@@ -127,6 +127,16 @@ If it does, find the extension(s) preventing RYD from working correctly and re-c
 
 <br>
 
+> ### uBlock Origin (advanced user-mode only)
+>
+> **Issue:** YouTube dislike count shows DISLIKES DISABLED instead of the actual number. This is because access to RYD API is blocked by uBlock Origin, but _**only**_ in advanced user-mode with dynamic URL filtering enabled (similar to uMatrix).
+>
+> **Solution:** Exclude network requests for `returnyoutubedislikeapi.com` from dynamic filtering with _noop_. Either through uBlock Origin's logger UI or by adding `behind-the-scene returnyoutubedislikeapi.com * noop` to your _My rules_ list.
+>
+> ![fix_RYD_conflict_in_uBlock_Origin](https://user-images.githubusercontent.com/23041682/156930513-a36cc874-fc5a-4994-8695-b9fa404611de.png)
+
+<br>
+
 <br>
 
 ## iOS app
