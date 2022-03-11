@@ -10,7 +10,7 @@
   - [Check for conflicting extensions](#check-for-conflicting-extensions)
   - [Known conflicts](#known-conflicts)
 - [iOS app](#ios-app)
-- [YouTube Vanced app](#youtube-vanced-app)
+- [Vanced](#vanced)
 - [Contact in Discord Server](#contact-in-discord-server)
 - [Useful Links](#useful-links)
 
@@ -147,8 +147,8 @@ Coming soon. Please have patience.
 
 <br>
 
-## YouTube Vanced app
-<!-- Youtube Vanced -->
+## Vanced
+<!-- Vanced -->
 If you have issue please check our link below.
 1. [Vanced Troubleshooting.](https://vanced.notion.site/vanced/17fe35c2ed654afaab7d0e544f1b805e?v=e8649f4155574e35b5c8d8097bbf5c3f)
 2. [Vanced FAQ.](https://vanced.notion.site/vanced/f280fa39e4dd4285aeb2d175465903cc?v=92f52aafdf634222b71c68cd7dddbf22)
@@ -187,7 +187,7 @@ If you do not see your issue above, please join our server.
 
 [Return-YouTube-Dislike Discord Server][3]
 
-[YouTube Vanced Discord Server][5]
+[Vanced Discord Server][5]
 
 <!-- links -->
 
