@@ -157,7 +157,7 @@ If you have issue please check our link below.
 If you do not see your issue above, please join our server.
 1. [Contact Vanced Team - discord.gg/Vanced][5]
 2. [Contact Vanced Team - Telegram](https://t.me/joinchat/nF8JXiQur9A5OGZk)<br>
-Vanced is not related to Youtube in anykind of way.
+(Vanced is not affiliated with Google/YouTube)
 <br><br>
 ## Contact in Discord Server
 
