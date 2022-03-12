@@ -149,10 +149,11 @@ Coming soon. Please have patience.
 
 ## Vanced
 <!-- Vanced -->
-If you have issue please check our link below.
+If you have an issue please check our link below.
 1. [Vanced Troubleshooting.](https://vanced.notion.site/vanced/17fe35c2ed654afaab7d0e544f1b805e?v=e8649f4155574e35b5c8d8097bbf5c3f)
 2. [Vanced FAQ.](https://vanced.notion.site/vanced/f280fa39e4dd4285aeb2d175465903cc?v=92f52aafdf634222b71c68cd7dddbf22)
-3. [(OLD) Vanced Troubleshooting.](https://telegra.ph/Troubleshooting-for-vanced-03-19)
+3. [Vanced Troubleshooting (To be used if you can't find issues in the notion troubleshooting)](https://telegra.ph/Troubleshooting-for-vanced-03-19)
+4. [Vanced FAQ (To be used if you can't find issues in the notion FAQ)](https://telegra.ph/Vanced-FAQ-08-31)
 
 If you do not see your issue above, please join our server.
 1. [Contact Vanced Team - Discord][5]
