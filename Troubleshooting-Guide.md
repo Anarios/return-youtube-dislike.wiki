@@ -155,9 +155,13 @@ If you have issue please check our link below.
 3. [(OLD) Vanced Troubleshooting.](https://telegra.ph/Troubleshooting-for-vanced-03-19)
 
 If you do not see your issue above, please join our server.
-1. [Contact Vanced Team - discord.gg/Vanced][5]
-2. [Contact Vanced Team - Telegram](https://t.me/joinchat/nF8JXiQur9A5OGZk)<br>
-(Vanced is not affiliated with Google/YouTube)
+1. [Contact Vanced Team - Discord][5]
+2. [Contact Vanced Team - Telegram](https://t.me/joinchat/nF8JXiQur9A5OGZk)
+
+**YouTube is owned by Google LLC.**
+
+**Vanced is not affiliated in any way with Google/YouTube.**
+
 <br><br>
 ## Contact in Discord Server
 
