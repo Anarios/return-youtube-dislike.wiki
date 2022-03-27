@@ -80,14 +80,14 @@ It should be able to work on [all Chromium-based browsers (list here)][4]. But t
 
 2. **From F-Droid Store**
 
-  - [Show Youtube Dislikes](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
+  - [Show Youtube Dislikes](https://bit.ly/3qETimq)
   
-    [Download from here (Click here)](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
+    [Download from here (Click here)](https://bit.ly/3qETimq)
 
-    The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://github.com/jesperbakhandskemager/view-youtube-dislike)
+    The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://bit.ly/3wFI0C0)
 
     You can download the apk file from
-    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/)
+    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://bit.ly/3wFI0C0)
 
     **Note: This app is NOT made by the original author of the extension**.
 
