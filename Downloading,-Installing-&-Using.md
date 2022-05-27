@@ -119,6 +119,8 @@ For now, you can try this
   
   This is an iOS port [**developed by a separate team**](https://github.com/PoomSmart/Return-YouTube-Dislikes) not related to the owner of github.com/Anarios/return-youtube-dislike
 
+<br>
+
 #### Userscript
 
 [Download from here](https://returnyoutubedislike.com/install)
