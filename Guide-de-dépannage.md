@@ -1,3 +1,5 @@
+Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-youtube-dislike/wiki/Troubleshooting-Guide)
+
 **Contenu**
 
 - [Extension](#extension)
