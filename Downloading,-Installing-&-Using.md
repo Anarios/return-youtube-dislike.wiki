@@ -1,4 +1,4 @@
-
+Read this in other languages: [Français](https://github.com/Anarios/return-youtube-dislike/wiki/T%C3%A9l%C3%A9chargement,-installation-et-utilisation)
 
 **Contents**
 
