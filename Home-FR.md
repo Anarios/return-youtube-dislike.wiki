@@ -6,6 +6,8 @@ Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-y
 <!-- - [FAQ](#faq)
 - [Autres listes](#autres-listes) -->
 
+‎
+
 ## Guides
 
 - [Téléchargement, installation et utilisation](https://github.com/Anarios/return-youtube-dislike/wiki/Téléchargement,-installation-et-utilisation)
@@ -15,6 +17,8 @@ Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-y
 - [Contribution](/CONTRIBUTINGfr.md) -->
 <!-- - [Comment mettre à jour le wiki](/) -->
 
+‎
+
 <!--
 ## FAQ
 
@@ -23,6 +27,8 @@ Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-y
 - [Vie privée](FAQ_Privacyfr.md)
 - [Technique](FAQ_Technicalfr.md)
 - [Créateurs](FAQ_Creatorsfr.md)
+
+‎
 
 ## Autres listes
 
