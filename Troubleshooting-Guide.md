@@ -1,3 +1,5 @@
+Read this in other languages: [Français](https://github.com/Anarios/return-youtube-dislike/wiki/Guide-de-d%C3%A9pannage)
+
 **Index**
 
 - [Extension](#extension)
