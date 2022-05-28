@@ -1,3 +1,5 @@
+Read this in other languages: [Français](https://github.com/Anarios/return-youtube-dislike/wiki/Home-FR)
+
 **Contents**
 
 - [Guides](#guides.md)
