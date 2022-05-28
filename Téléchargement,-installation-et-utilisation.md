@@ -14,11 +14,11 @@
   - [Ordinateur](#ordinateur)
     - [**Navigateurs basés sur Chromium**](#navigateurs-basés-sur-chromium-1)
       - [Depuis le Chrome Webstore](#depuis-le-chrome-webstore)
-      - [À partir du fichier crx/zip](#à-partir-du-fichier-crxzip)
+      - [A partir du fichier crx/zip](#a-partir-du-fichier-crxzip)
       - [Depuis le dossier dézippé](#depuis-le-dossier-dézippé)
     - [**Navigateurs basés sur Firefox**](#navigateurs-basés-sur-firefox-1)
       - [Depuis la boutique d'add-ons](#depuis-la-boutique-dadd-ons)
-      - [À partir du fichier xpi/jar/zip](#à-partir-du-fichier-xpijarzip)
+      - [A partir du fichier xpi/jar/zip](#a-partir-du-fichier-xpijarzip)
   - [Mobile](#mobile-1)
     - [Android](#android-1)
       - [Application du Play Store](#application-du-play-store)
@@ -145,7 +145,7 @@ Pour l'instant, vous pouvez essayer ceci
 
 <br>
 
-##### À partir du fichier crx/zip
+##### A partir du fichier crx/zip
 
 1. Téléchargez le fichier crx/zip.
 2. Tapez [`chrome://extensions`][6] dans la barre d'adresse.
@@ -180,7 +180,7 @@ Pour l'instant, vous pouvez essayer ceci
 
 <br>
 
-##### À partir du fichier xpi/jar/zip
+##### A partir du fichier xpi/jar/zip
 
 1. Tapez `about:addons` dans la barre d'adresse et appuyez sur "Entrée". Vous pouvez également utiliser
    `Ctrl` + `Shift` + `A` sur Windows et
