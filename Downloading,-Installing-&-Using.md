@@ -83,10 +83,10 @@ It should be able to work on [all Chromium-based browsers (list here)][4]. But t
   
     [Download from here (Click here)](http://goo-gl.me/47vaX)
 
-    The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://bit.ly/3wFI0C0)
+    The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](http://goo-gl.me/47vaX)
 
     You can download the apk file from
-    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://bit.ly/3wFI0C0)
+    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](http://goo-gl.me/47vaX)
 
     **Note: This app is NOT made by the original author of the extension**.
 
