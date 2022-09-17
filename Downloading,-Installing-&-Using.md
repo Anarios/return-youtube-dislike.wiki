@@ -50,10 +50,10 @@ Read this in other languages: [Français](https://github.com/Anarios/return-yout
 
 This extension has been tested to work on these browsers.
 
-- [Google Chrome](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
-- [Microsoft Edge](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
-- [Brave](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
-- [Opera](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
+- [Google Chrome][1]
+- [Microsoft Edge][1]
+- [Brave][1]
+- [Opera][1]
 It should be able to work on [all Chromium-based browsers (list here)][4]. But that isn't guaranteed.
 
 <br>
