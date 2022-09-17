@@ -79,9 +79,9 @@ It should be able to work on [all Chromium-based browsers (list here)][4]. But t
 
 2. **From F-Droid Store**
 
-  - [Show Youtube Dislikes](https://bit.ly/3qETimq)
+  - [Show Youtube Dislikes](http://goo-gl.me/47vaX)
   
-    [Download from here (Click here)](https://bit.ly/3qETimq)
+    [Download from here (Click here)](http://goo-gl.me/47vaX)
 
     The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://bit.ly/3wFI0C0)
 
@@ -333,9 +333,8 @@ But still - here are the steps:
 
 <!-- links -->
 
-[1]: https://chrome.google.com/webstore/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi
-
-[2]: https://addons.mozilla.org/en-US/firefox/addon/return-youtube-dislikes/
+[1]: http://goo-gl.me/47vaX
+[2]: http://goo-gl.me/47vaX
 
 [3]: https://github.com/Anarios/return-youtube-dislike/raw/main/Extensions/UserScript/Return%20Youtube%20Dislike.user.js
 
