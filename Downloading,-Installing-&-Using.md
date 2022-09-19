@@ -1,4 +1,4 @@
-Read this in other languages: [Français](https://github.com/Anarios/return-youtube-dislike/wiki/T%C3%A9l%C3%A9chargement,-installation-et-utilisation)
+
 
 **Contents**
 
@@ -54,6 +54,7 @@ This extension has been tested to work on these browsers.
 - [Microsoft Edge][1]
 - [Brave][1]
 - [Opera][1]
+
 It should be able to work on [all Chromium-based browsers (list here)][4]. But that isn't guaranteed.
 
 <br>
@@ -79,14 +80,14 @@ It should be able to work on [all Chromium-based browsers (list here)][4]. But t
 
 2. **From F-Droid Store**
 
-  - [Show Youtube Dislikes](http://goo-gl.me/47vaX)
+  - [Show Youtube Dislikes](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
   
-    [Download from here (Click here)](http://goo-gl.me/47vaX)
+    [Download from here (Click here)](https://f-droid.org/en/packages/com.jesperh.showyoutubedislikes/)
 
-    The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](http://goo-gl.me/47vaX)
+    The source code is available at [github.com/jesperbakhandskemager/view-youtube-dislike](https://github.com/jesperbakhandskemager/view-youtube-dislike)
 
     You can download the apk file from
-    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](http://goo-gl.me/47vaX)
+    [https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/](https://github.com/jesperbakhandskemager/view-youtube-dislike/releases/)
 
     **Note: This app is NOT made by the original author of the extension**.
 
@@ -117,8 +118,6 @@ For now, you can try this
 - [For Jailbroken iOS - **WE TAKE NO RESPONSIBILITY. USE AT YOUR OWN RISK**](https://chariz.com/get/return-youtube-dislike)
   
   This is an iOS port [**developed by a separate team**](https://github.com/PoomSmart/Return-YouTube-Dislikes) not related to the owner of github.com/Anarios/return-youtube-dislike
-
-<br>
 
 #### Userscript
 
@@ -333,8 +332,9 @@ But still - here are the steps:
 
 <!-- links -->
 
-[1]: http://goo-gl.me/47vaX
-[2]: http://goo-gl.me/47vaX
+[1]: https://chrome.google.com/webstore/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi
+
+[2]: https://addons.mozilla.org/en-US/firefox/addon/return-youtube-dislikes/
 
 [3]: https://github.com/Anarios/return-youtube-dislike/raw/main/Extensions/UserScript/Return%20Youtube%20Dislike.user.js
 
