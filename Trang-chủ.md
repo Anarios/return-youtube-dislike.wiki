@@ -20,7 +20,7 @@
 ‎
 
 <!--
-## Hỏi-Đáp <!-- ## FAQs -->
+## Hỏi-Đáp [!-- ## FAQs --]
 
 - [Tổng quát](FAQvi.md)
 - [Bảo mật](SECURITY-FAQvi.md)
