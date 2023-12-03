@@ -1,4 +1,4 @@
-Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-youtube-dislike/wiki/Troubleshooting-Guide)
+Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-youtube-dislike/wiki/Troubleshooting-Guide), [Tiếng Việt](https://github.com/Anarios/return-youtube-dislike/wiki/Hướng-dẫn-Khắc-phục-Sự-cố)
 
 **Contenu**
 
