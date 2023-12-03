@@ -1,4 +1,4 @@
-Read this in other languages: [Français](https://github.com/Anarios/return-youtube-dislike/wiki/Guide-de-d%C3%A9pannage)
+Read this in other languages: [Français](https://github.com/Anarios/return-youtube-dislike/wiki/Guide-de-d%C3%A9pannage), [Tiếng Việt](https://github.com/Anarios/return-youtube-dislike/wiki/Hướng-dẫn-Khắc-phục-Sự-cố)
 
 **Index**
 
