@@ -1,4 +1,4 @@
-Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-youtube-dislike/wiki)
+Lisez ceci dans d'autres langues : [English](https://github.com/Anarios/return-youtube-dislike/wiki), [Tiếng Việt](https://github.com/Anarios/return-youtube-dislike/wiki/Trang-chủ)
 
 **Contenu**
 
